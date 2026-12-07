@@ -1,0 +1,5 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Public site images must be committed as regular files so static hosts can serve them.
+uploads/** -filter -diff -merge -text
