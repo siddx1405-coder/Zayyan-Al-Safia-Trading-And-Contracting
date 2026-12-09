@@ -4,7 +4,7 @@ type Lang = "en" | "ar";
 
 const images = {
   curtain: "/uploads/13fd1c9d-9818-49b5-8497-e33f93335090.png",
-  carpet: "/uploads/18d5f396-40e2-4676-8fbd-87450eae8163.png",
+  carpet: "/uploads/carpet-swatches.png",
   spc: "/uploads/665eb346-c24d-402a-a736-1ae9674d0426.png",
   officeFloor: "/uploads/2bbfb923-eeab-482a-8810-72cd880cbdb2.png",
   tv: "/uploads/0f5b1e30-3230-4994-9661-50406e331a28.png",
@@ -196,7 +196,7 @@ const serviceImages = [
   images.wallpaper,
   images.cabinet,
 ];
-const featured = [4, 6, 9, 0, 2, 7];
+const featured = [4, 6, 9, 1, 2, 7];
 
 function ArrowIcon() {
   return (
